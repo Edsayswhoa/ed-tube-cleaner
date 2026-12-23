@@ -1,0 +1,64 @@
+/* Retro 80's Arcade Theme — overrides NES.css defaults */
+:root {
+  --arcade-bg: #0b0d17;
+  --arcade-panel: #14182a;
+  --arcade-red: #ff3b5c;
+  --arcade-green: #22ff88;
+  --metal-nav: linear-gradient(
+    180deg,
+    #f3f4f6 0%,
+    #9ca3af 48%,
+    #6b7280 52%,
+    #e5e7eb 100%
+  );
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--arcade-bg);
+  color: #f8fafc;
+  font-family: "Press Start 2P", cursive;
+  min-height: 100vh;
+}
+
+/* Readable retro CRT font for descriptions & longer text */
+.desc-text {
+  font-family: "VT323", monospace;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  color: #cbd5e1;
+}
+
+/* Metallic silver nav bar from your sketch */
+.metallic-nav {
+  background: var(--metal-nav);
+  border-top: 4px solid #ffffff;
+  border-bottom: 4px solid #374151;
+  box-shadow: 0 6px 0 #000;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Garbage-can cursor when hovering the Delete / Unsubscribe button */
+.trash-cursor {
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' style='font-size:24px'><text y='24'>🗑️</text></svg>"), pointer;
+}
+
+/* Neon accent borders for the two-column layout */
+.keep-text {
+  color: var(--arcade-green);
+}
+
+.delete-text {
+  color: var(--arcade-red);
+}
+
+.column-divider {
+  border-right: 4px dashed rgba(255, 255, 255, 0.25);
+}
